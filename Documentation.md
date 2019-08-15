@@ -6,7 +6,7 @@ To change the color of the background or foreground, simply use the Color comman
     Forecolor
 Enter your color after you type either of those statements.
 `Example: Backcolor 
-Green`
+    Green`
 `Example: Forecolor Black`
 List of colors:
 
