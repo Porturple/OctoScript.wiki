@@ -25,8 +25,8 @@ List of colors:
 Text Commands:
 To generate text on the screen, use the Echo command and the text you want to use!
 Examples: 
-`Echo Porter is a great programmer!`
-`Echo Press any button to continue...`
+    `Echo Porter is a great programmer!`
+    `Echo Press any button to continue...`
 
 
 Wait:
