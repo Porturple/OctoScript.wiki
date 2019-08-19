@@ -4,15 +4,12 @@ The official credits for OctoScript!
 
 John Spahr
 
-
-
 ### Graphic design and repository manager:
 
 Porter Parent
 
-
-
 ### Contributors:
 
 John Spahr
+
 Porter Parent
