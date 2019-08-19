@@ -1,17 +1,18 @@
 # Credits
-Programming and updates: 
+The official credits for OctoScript!
+### Programming and updates: 
 
 John Spahr
 
 
 
-Graphic design and repository manager:
+### Graphic design and repository manager:
 
 Porter Parent
 
 
 
-Contributors:
+### Contributors:
 
 John Spahr
 Porter Parent
